@@ -1,0 +1,30 @@
+  GNU nano 8.7                       .gitignore                       Modified
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistema operativo
+.DS_Store
+
+# Variables de entorno
+.env
